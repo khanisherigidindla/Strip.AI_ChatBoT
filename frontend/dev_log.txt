@@ -1,0 +1,88 @@
+
+> strip-ai-web@1.0.0 dev
+> vite
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m1106[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m1:20:15 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/TopNav.tsx[22m
+[2m1:20:16 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/SideRail.tsx[22m
+[2m1:20:24 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/StatCard.tsx[22m
+[2m1:20:24 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/OverviewChart.tsx[22m
+[2m1:20:24 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/QuickGenerate.tsx[22m
+[2m1:20:24 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/RecentActivity.tsx[22m
+[2m1:20:24 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/History.tsx[22m
+[2m1:20:24 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/RightColumn.tsx[22m
+[2m1:20:41 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/OverviewChart.tsx[22m
+[2m1:20:41 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/OverviewChart.tsx[22m
+[2m1:20:59 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/RightColumn.tsx[22m
+[2m1:20:59 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/RightColumn.tsx[22m
+[2m1:21:16 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m1:21:30 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m1:21:42 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m1:24:49 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/TopNav.tsx[22m
+[2m1:24:49 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/SideRail.tsx[22m
+[2m1:24:50 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/HeroCard.tsx[22m
+[2m1:24:50 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/BalanceCard.tsx[22m
+[2m1:24:50 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/QuickSend.tsx[22m
+[2m1:24:50 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/OverviewChart.tsx[22m
+[2m1:24:50 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Transactions.tsx[22m
+[2m1:24:50 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/RightColumn.tsx[22m
+[2m1:24:50 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Statistics.tsx[22m
+[2m1:24:50 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ChatView.tsx[22m
+[2m1:24:50 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/PostStudio.tsx[22m
+[2m1:24:50 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Models.tsx[22m
+[2m1:25:10 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/lib/api.ts[22m
+[2m1:25:11 PM[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/components/TopNav.tsx (resolved id: C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/components/TopNav.tsx) in C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/App.tsx. Does the file exist?
+[2m1:25:11 PM[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/components/HeroCard.tsx (resolved id: C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/components/HeroCard.tsx) in C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/App.tsx. Does the file exist?
+[2m1:25:11 PM[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/components/QuickSend.tsx (resolved id: C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/components/QuickSend.tsx) in C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/App.tsx. Does the file exist?
+[2m1:25:11 PM[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/components/BalanceCard.tsx (resolved id: C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/components/BalanceCard.tsx) in C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/App.tsx. Does the file exist?
+[2m1:25:11 PM[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/components/SideRail.tsx (resolved id: C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/components/SideRail.tsx) in C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/App.tsx. Does the file exist?
+[2m1:25:11 PM[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/components/OverviewChart.tsx (resolved id: C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/components/OverviewChart.tsx) in C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/App.tsx. Does the file exist?
+[2m1:25:11 PM[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/components/Transactions.tsx (resolved id: C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/components/Transactions.tsx) in C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/App.tsx. Does the file exist?
+[2m1:25:11 PM[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/components/ChatView.tsx (resolved id: C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/components/ChatView.tsx) in C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/App.tsx. Does the file exist?
+[2m1:25:11 PM[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/components/RightColumn.tsx (resolved id: C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/components/RightColumn.tsx) in C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/App.tsx. Does the file exist?
+[2m1:25:11 PM[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/components/PostStudio.tsx (resolved id: C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/components/PostStudio.tsx) in C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/App.tsx. Does the file exist?
+[2m1:25:11 PM[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/components/Statistics.tsx (resolved id: C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/components/Statistics.tsx) in C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/App.tsx. Does the file exist?
+[2m1:25:11 PM[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/components/Models.tsx (resolved id: C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/components/Models.tsx) in C:/Users/HP/Documents/Projects/Strip_Chatbot_AI/Generative_AIAgent/frontend-web/src/App.tsx. Does the file exist?
+[2m1:25:18 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/lib/api.ts[22m
+[2m1:32:09 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m1:32:23 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m1:32:29 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m1:33:00 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m1:33:40 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m1:34:54 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m1:35:38 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m1:42:47 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/lib/api.ts[22m
+[2m1:48:40 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ChatArea.tsx[22m
+[2m1:48:40 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ChatArea.tsx[22m
+[2m1:48:58 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ChatArea.tsx[22m
+[2m1:49:31 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m1:49:31 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m1:50:40 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m1:50:48 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m1:50:54 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m1:51:08 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m1:51:15 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m1:51:21 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m1:51:33 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m1:57:22 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m1:57:28 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m1:57:34 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m1:57:40 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m1:57:47 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m1:57:57 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m1:58:04 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m1:58:13 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m1:58:23 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Sidebar.tsx[22m
+[2m2:03:33 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m2:12:47 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Sidebar.tsx[22m
+[2m2:13:09 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m2:13:17 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m2:13:24 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m2:16:50 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ChatArea.tsx[22m
+[2m2:19:53 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m2:20:55 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m

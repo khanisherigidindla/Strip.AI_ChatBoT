@@ -1,9 +1,15 @@
-import streamlit as st
-from llm_helper import get_llm
 import os
-from dotenv import load_dotenv
+import sys
 from datetime import datetime
+import streamlit as st
+
+# Point Python at the backend folder so app.py can import llm_helper etc.
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+
+from dotenv import load_dotenv
+from llm_helper import get_llm
 import json
+
 try:
     import PyPDF2
     PDF_SUPPORT = True

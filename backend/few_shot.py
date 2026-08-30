@@ -1,11 +1,14 @@
-import pandas as pd
+import os
 import json
+import pandas as pd
 
 
 class FewShotPosts:
-    def __init__(self, file_path="data/processed_posts.json"):
+    def __init__(self, file_path=None):
         self.df = None
         self.unique_tags = None
+        if file_path is None:
+            file_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "processed_posts.json")
         self.load_posts(file_path)
 
     def load_posts(self, file_path):
